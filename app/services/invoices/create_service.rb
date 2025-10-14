@@ -10,6 +10,7 @@ module Invoices
 
     def execute!
       new_invoice.save!
+      publish_invoice_completed
       new_invoice
     end
 
@@ -17,6 +18,10 @@ module Invoices
 
     def new_invoice
       @new_invoice ||= Invoice.new(@params)
+    end
+
+    def publish_invoice_completed
+      InvoiceCreatedEvent.new(new_invoice).publish!
     end
 
     def customer_valid!

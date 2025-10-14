@@ -47,6 +47,7 @@ gem 'solid_queue'                                   # Active Job backend with DB
 gem 'bootsnap', require: false                      # Speed up boot time
 gem 'kamal', require: false                         # Deploy this application anywhere as a Docker container [https://kamal-deploy.org]
 gem 'thruster', require: false                      # Asset compression for Puma
+gem 'bunny'                                         # Messaging with RabbitMQ
 
 # ==============================================================================================
 # Development / Test

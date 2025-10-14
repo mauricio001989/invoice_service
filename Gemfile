@@ -36,6 +36,7 @@ gem 'tzinfo-data', platforms: %i[ windows jruby ]   # Timezone support for Windo
 # ==============================================================================================
 gem 'jbuilder'                                      # Build JSON responses
 gem 'pagy'                                          # Fast pagination
+gem 'has_scope'                                     # Add filters to the response
 
 # ==============================================================================================
 # Infra / Cache / Queue / Realtime

@@ -28,7 +28,7 @@ gem 'sdk', git: 'https://github.com/mauricio001989/sdk.git' # http requests betw
 gem 'active_model_serializers'                      # Serializers for JSON APIs
 gem "sqlite3", ">= 2.1"                             # Use sqlite3 as the database for Active Record
 gem 'puma', '>= 5.0'                                # Web server
-gem 'rails', '~> 8.0.3'                             # Rails framework
+gem 'rails', '~> 8.1.1'                             # Rails framework
 gem 'tzinfo-data', platforms: %i[ windows jruby ]   # Timezone support for Windows/JRuby
 
 # ==============================================================================================
